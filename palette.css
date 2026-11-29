@@ -803,3 +803,5 @@ body,
 .career .career-date { font-size: 18px; }
 
 #career .career-row .career-date { font-size: 16px; }
+
+#career .career-row p { color: rgb(48 28 27 / 72%); }
