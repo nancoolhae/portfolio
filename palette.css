@@ -676,3 +676,14 @@ body,
   border-radius: 999px;
   padding: 3px 9px;
 }
+
+/* Slightly smaller card copy on both project listings. */
+:is(.featured-projects, .all-projects) .card-meta h3 { font-size: 22px; }
+:is(.featured-projects, .all-projects) .card-meta p.card-summary { font-size: 15px; }
+:is(.featured-projects, .all-projects) .tag-row span,
+:is(.featured-projects, .all-projects) .card-date,
+:is(.featured-projects, .all-projects) .card-date .card-document-type,
+:is(.featured-projects, .all-projects) .project-status { font-size: 13px; }
+@media (max-width: 740px) {
+  :is(.featured-projects, .all-projects) .card-meta h3 { font-size: 20px; }
+}
