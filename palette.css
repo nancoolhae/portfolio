@@ -574,3 +574,56 @@ body,
     border-bottom: 0;
   }
 }
+
+/* Reading scale: 24px card titles, 16px copy, 14px supporting labels. */
+.header nav a { font-size: 16px; }
+.introduction h1 { font-size: clamp(26px, 2.25vw, 40px); }
+:is(.featured-projects, .career-sidebar, .sweetness, .about, .contact) h2 {
+  font-size: clamp(32px, 2.6vw, 44px);
+}
+.all-projects h1 { font-size: clamp(36px, 3.4vw, 56px); }
+:is(.featured-projects, .career-sidebar, .sweetness, .about, .contact) .eyebrow,
+.all-projects .eyebrow { font-size: 16px; }
+#personal-downloads > .button,
+.featured-projects .all-projects-link,
+#career-filters button,
+.all-projects #project-filters button,
+.project-downloads .button { font-size: 16px; }
+:is(.featured-projects, .all-projects) .card-meta h3 { font-size: 24px; line-height: 1.5; }
+:is(.featured-projects, .all-projects) .card-meta p.card-summary { font-size: 16px; line-height: 1.7; }
+.tag-row span { font-size: 14px; }
+:is(.featured-projects, .all-projects) .card-date,
+:is(.featured-projects, .all-projects) .card-date .card-document-type,
+.project-status { font-size: 14px; }
+.career-profile h3 { font-size: clamp(26px, 2vw, 32px); }
+.career-profile dl { font-size: 16px; }
+.career .career-row h3 { font-size: 18px; }
+.career .career-row p, .career .career-date { font-size: 16px; }
+.about-stories h3, .sweetness-tool h3 { font-size: 24px; }
+.about-stories p, .sweetness-tool p { font-size: 16px; }
+.tool-meter-row span, .sweetness-tool-heading span, .sweetness-legend { font-size: 14px; }
+.contact-card-label { font-size: 16px; }
+.contact-card-value { font-size: clamp(16px, 1.3vw, 20px); }
+.portfolio-footer .footer-bottom { font-size: 14px; }
+.footer-bottom .resolution-note { flex-basis: 100%; }
+.detail-header h2 { font-size: clamp(22px, 2vw, 28px); }
+.detail-header p, .project-facts { font-size: 16px; }
+.project-overview > h3, .project-contributions > h3,
+.project-contribution-list h4, .project-story h3 { font-size: 20px; }
+.project-contribution-list p, .project-story > p:last-child,
+.preview-pending p { font-size: 16px; }
+.project-contribution-number, .project-story .story-label,
+.project-previews figcaption, .download-status { font-size: 14px; }
+.project-facts-with-award > div:nth-child(4) dd { color: var(--orange); }
+@media (hover: hover) {
+  #project-filters button[aria-pressed]:hover { color: var(--ink); }
+}
+@media (max-width: 740px) {
+  .header nav a { font-size: 16px; }
+  :is(.featured-projects, .all-projects) .card-meta h3 { font-size: 22px; }
+  .about-stories h3, .sweetness-tool h3 { font-size: 22px; }
+  .detail-header h2 { font-size: 22px; }
+  .detail-header p { font-size: 14px; }
+  .project-facts { font-size: 15px; }
+  .contact-card-label { font-size: 14px; }
+}
