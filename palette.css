@@ -795,3 +795,7 @@ body,
 .footer-notices .resolution-note { flex-basis: auto; }
 
 #career { border: 0; }
+
+#skills .gauge-track { background: var(--paper); }
+#skills .gauge-fill { background: var(--orange); opacity: 1; }
+.portfolio-footer .footer-bottom { padding-right: 0; }
