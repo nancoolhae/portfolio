@@ -793,3 +793,5 @@ body,
 }
 .footer-notices > span { font: inherit; color: inherit; }
 .footer-notices .resolution-note { flex-basis: auto; }
+
+#career { border: 0; }
