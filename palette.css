@@ -737,3 +737,34 @@ body,
 @media (max-width: 740px) {
   .featured-projects .journal-card .card-meta { padding: 16px; }
 }
+
+/* Restore the original featured card layout, without summary copy. */
+.featured-projects .project-grid { gap: 20px; }
+.featured-projects .card-meta { padding: 16px; }
+.featured-projects .tag-row { gap: 6px; margin-bottom: 10px; }
+.featured-projects .tag-row span {
+  background: var(--section-tint);
+  border-color: var(--project-card-border);
+  border-radius: 10px;
+  color: var(--ink);
+  padding: 4px 9px;
+}
+.featured-projects .card-meta h3 {
+  margin-bottom: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.featured-projects .card-meta h3 a {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.featured-projects .card-date {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #e5e5e5;
+  justify-content: space-between;
+}
+@media (max-width: 740px) {
+  .featured-projects .card-meta { padding: 20px; }
+}
