@@ -778,3 +778,18 @@ body,
 }
 
 .featured-projects .card-meta h3 { font-weight: 600; }
+
+/* Extend only the skills backdrop; preserve its content width and height. */
+#skills {
+  box-shadow: 0 0 0 100vmax var(--section-tint);
+  clip-path: inset(0 -100vmax);
+}
+.footer-notices {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-inline-start: auto;
+  text-align: right;
+}
+.footer-notices > span { font: inherit; color: inherit; }
+.footer-notices .resolution-note { flex-basis: auto; }
