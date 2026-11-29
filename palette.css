@@ -723,3 +723,17 @@ body,
   .featured-projects .project-grid { gap: 34px; }
   .featured-projects .journal-card .card-meta { padding-top: 16px; }
 }
+
+/* Restore the featured card frame while retaining the editorial content order. */
+.featured-projects .project-card,
+.featured-projects .project-card:first-child.featured {
+  border: 1px solid var(--project-card-border);
+  border-radius: 16px;
+  background: var(--surface);
+  overflow: hidden;
+}
+.featured-projects .card-visual { border-radius: 0; }
+.featured-projects .journal-card .card-meta { padding: 20px; }
+@media (max-width: 740px) {
+  .featured-projects .journal-card .card-meta { padding: 16px; }
+}
