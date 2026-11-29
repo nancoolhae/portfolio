@@ -801,3 +801,5 @@ body,
 .portfolio-footer .footer-bottom { padding-right: 0; }
 
 .career .career-date { font-size: 18px; }
+
+#career .career-row .career-date { font-size: 18px; }
