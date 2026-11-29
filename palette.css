@@ -776,3 +776,5 @@ body,
   text-overflow: clip;
   overflow-wrap: anywhere;
 }
+
+.featured-projects .card-meta h3 { font-weight: 600; }
