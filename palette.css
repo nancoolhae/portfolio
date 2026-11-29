@@ -799,3 +799,5 @@ body,
 #skills .gauge-track { background: var(--paper); }
 #skills .gauge-fill { background: var(--orange); opacity: 1; }
 .portfolio-footer .footer-bottom { padding-right: 0; }
+
+.career .career-date { font-size: 18px; }
