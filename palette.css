@@ -805,3 +805,8 @@ body,
 #career .career-row .career-date { font-size: 16px; }
 
 #career .career-row p { color: rgb(48 28 27 / 72%); }
+
+.all-projects { max-width: 1440px; padding-inline: var(--pad); }
+@media (max-width: 740px) {
+  .all-projects { padding-inline: 22px; }
+}
