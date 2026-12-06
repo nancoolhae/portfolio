@@ -12,7 +12,7 @@ window.PORTFOLIO = {
     "address": "서울시 관악구"
   },
   "documents": {
-    "resume": "files/김아현_이력서.pdf",
+    "resume": "files/김아현_이력서_20261206.pdf",
     "letter": "files/김아현_자기소개서.pdf"
   },
   "projectDownloads": {
