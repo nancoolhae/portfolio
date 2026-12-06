@@ -1250,8 +1250,8 @@ window.PORTFOLIO = {
       "projects": [
         "effort",
         "twosome",
-        "khidi",
         "compass",
+        "khidi",
         "hanatour",
         "kindergarden",
         "effort-screen",
