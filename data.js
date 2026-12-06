@@ -1334,6 +1334,12 @@ window.PORTFOLIO = {
     ],
     "수상 및 주요활동": [
       {
+        "year": "2026.12",
+        "title": "2026 달란트 창업경진대회 달란트상",
+        "text": "비교를 성장의 기회로 바꾸는 어플리케이션 \"COMPASS\"",
+        "resultDescription": true
+      },
+      {
         "year": "2026.11",
         "title": "캡스톤디자인 PT 우수작 선정",
         "text": "비교를 성장의 기회로 바꾸는 어플리케이션 \"COMPASS\"",
