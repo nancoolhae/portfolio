@@ -484,7 +484,7 @@ window.PORTFOLIO = {
       ],
       "id": "compass",
       "inProgress": true,
-      "detailAward": "2026 캡스톤디자인 PT 우수작",
+      "detailAward": "2026 캡스톤디자인 PT 우수작\n2026 달란트 창업경진대회 달란트상",
       "contributions": [
         {
           "title": "문제 정의 및 서비스 아이디어 도출",
