@@ -14,7 +14,7 @@
 
   function renderCards(){
     const category=data.categories.find(c=>c.id===selected),list=category.projects.map(id=>data.projects.find(p=>p.id===id)).filter(Boolean);
-    grid.innerHTML=list.map(p=>`<article class="project-card" data-project="${p.id}"><a class="card-visual ${esc(p.color)}" href="#project/${p.id}" aria-label="${esc(p.title)} 상세 보기${p.inProgress ? ' (진행중)' : ''}">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name+' 기존 문서 발췌 이미지')}" loading="lazy" width="846" height="426">`:`<span class="card-type-art">${esc(p.name)}<small>${esc(p.type)}</small></span>`}${p.inProgress ? `<span class="project-status" aria-hidden="true">진행중</span>` : ''}<span class="card-arrow" aria-hidden="true">↗</span></a><div class="card-meta"><div class="tag-row" aria-label="활용 역량">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><h3><a href="#project/${p.id}">${esc(p.title)}</a></h3>${allPage ? `<p class="card-summary">${esc(p.summary)}</p>` : ''}<div class="card-date"><span class="card-document-type">${esc(p.type)}</span><span>${esc(projectPeriod(p))}</span></div></div></article>`).join('');
+    grid.innerHTML=list.map(p=>`<article class="project-card" data-project="${p.id}"><a class="card-visual ${esc(p.color)}" href="#project/${p.id}" aria-label="${esc(p.title)} 상세 보기${p.inProgress ? ' (진행중)' : ''}">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.imageAlt || p.name+' 기존 문서 발췌 이미지')}" loading="lazy" width="846" height="426">`:`<span class="card-type-art">${esc(p.name)}<small>${esc(p.type)}</small></span>`}${p.inProgress ? `<span class="project-status" aria-hidden="true">${esc(p.progressLabel || '진행중')}</span>` : ''}<span class="card-arrow" aria-hidden="true">↗</span></a><div class="card-meta"><div class="tag-row" aria-label="활용 역량">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div><h3><a href="#project/${p.id}">${esc(p.title)}</a></h3>${allPage ? `<p class="card-summary">${esc(p.summary)}</p>` : ''}<div class="card-date"><span class="card-document-type">${esc(p.type)}</span><span>${esc(projectPeriod(p))}</span></div></div></article>`).join('');
     $('#project-count').textContent=`${category.label}, ${list.length}개 문서`;
     filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===selected)));
   }
@@ -35,8 +35,11 @@
       ...item,
       file: sharedFiles?.[item.label] ?? item.file
     }));
+    const websiteButton = p.id === 'compass'
+      ? '<a class="button primary" href="https://yundaeun8291.github.io/compass-website/?rev=eb71ff4" target="_blank" rel="noopener noreferrer">웹사이트 보러가기 →</a>'
+      : '';
     const topDownloadMarkup = `<div class="project-downloads-top">
-      <div class="project-downloads" role="group" aria-label="프로젝트 소개 아래 문서 내려받기">${downloads.map(downloadButton).join('')}</div>
+      <div class="project-downloads" role="group" aria-label="프로젝트 소개 아래 문서 내려받기">${downloads.map(downloadButton).join('')}${websiteButton}</div>
       <p class="download-status" role="status"></p>
     </div>`;
     const contributions = p.contributions

@@ -25,7 +25,7 @@ window.PORTFOLIO = {
     },
     "effort": {
       "전체 문서 내려받기": "files/김아현_사회초년생 거절 연습 어플리케이션 “NO력” 기획서.pdf",
-      "화면설계서 내려받기": "files/김아현_사회초년생 거절 연습 어플리케이션 “NO력” 화면설계서.pdf"
+      "화면설계서 내려받기": "files/김아현_NO력_화면설계서_20261209.pdf"
     },
     "twosome": {
       "전체 문서 내려받기": "files/김아현_사용성 평가 기반 투썸하트 앱 ‘영수증 적립’ 기능 진입 경로 개선 보고서.pdf",
@@ -872,6 +872,8 @@ window.PORTFOLIO = {
         }
       ],
       "id": "effort-screen",
+      "inProgress": true,
+      "progressLabel": "진행 중",
       "base": "effort",
       "type": "화면설계서",
       "popup": "pop_up-08",
