@@ -810,3 +810,7 @@ body,
 @media (max-width: 740px) {
   .all-projects { padding-inline: 22px; }
 }
+
+@media (hover: hover) {
+  #about .about-stories article:hover { background-color: #FFE9BF; }
+}
